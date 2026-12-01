@@ -26,7 +26,7 @@ export const FinalScene: React.FC<FinalSceneProps> = ({
       <div className="max-w-4xl">
         <h1
           data-final-name
-          className="heading-editorial [word-spacing:0.22em] text-[clamp(2.75rem,10vw,7.5rem)] text-[#0B090E]"
+          className="heading-editorial text-[clamp(2.75rem,10vw,7.5rem)] text-[#0B090E] [word-spacing:0.24em]"
         >
           {PORTFOLIO_CONFIG.identity.displayName}
         </h1>

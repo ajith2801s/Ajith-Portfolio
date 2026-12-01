@@ -31,7 +31,7 @@ export const Navigation: React.FC = () => {
         <a
           href="#top"
           onClick={() => setMenuOpen(false)}
-          className="shrink-0 font-sans text-sm sm:text-base font-black tracking-tight [word-spacing:0.18em] text-[#0B090E] whitespace-nowrap"
+          className="shrink-0 font-sans text-sm sm:text-base font-black tracking-tight text-[#0B090E] whitespace-nowrap [word-spacing:0.14em]"
         >
           {PORTFOLIO_CONFIG.identity.displayName}
         </a>
