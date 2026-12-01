@@ -81,7 +81,7 @@ test.describe('Ajith Sethuraman Cinematic Portfolio — Sticky Track & ScrollTri
       await page.waitForTimeout(350);
 
       await expect(
-        page.locator('[data-scene="final"]').getByRole('heading', { name: 'AJITH S.' })
+        page.locator('[data-scene="final"]').getByRole('heading', { name: 'AJITH S', exact: true })
       ).toBeVisible();
       await expect(
         page.locator('[data-scene="final"]').getByText('Building Beyond Code. Engineering What Comes Next.')
@@ -98,7 +98,7 @@ test.describe('Ajith Sethuraman Cinematic Portfolio — Sticky Track & ScrollTri
       }, Math.round(distance * 0.98));
       await page.waitForTimeout(350);
       await expect(
-        page.locator('[data-scene="final"]').getByRole('heading', { name: 'AJITH S.' })
+        page.locator('[data-scene="final"]').getByRole('heading', { name: 'AJITH S', exact: true })
       ).toBeVisible();
       await expect(
         page.locator('[data-scene="final"]').getByText('Building Beyond Code. Engineering What Comes Next.')

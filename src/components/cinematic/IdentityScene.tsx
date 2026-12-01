@@ -24,7 +24,7 @@ export const IdentityScene: React.FC = () => {
 
         <div
           data-identity-name
-          className="heading-editorial text-[clamp(2.8rem,12vw,9rem)] text-[#FAF9FC] whitespace-nowrap"
+          className="heading-editorial [word-spacing:0.22em] text-[clamp(2.8rem,12vw,9rem)] text-[#FAF9FC] whitespace-nowrap"
         >
           {PORTFOLIO_CONFIG.identity.displayName}
         </div>
