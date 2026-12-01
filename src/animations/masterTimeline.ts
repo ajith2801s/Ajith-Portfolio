@@ -90,7 +90,7 @@ export function buildMasterTimeline(
         setScene('10 · EDITORIAL');
       } else {
         setTheme('light');
-        setScene('11 · AJITH');
+        setScene('11 · AJITH S');
       }
     },
     onComplete: () => {

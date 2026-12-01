@@ -102,7 +102,7 @@ export interface PortfolioConfig {
 
 export const PORTFOLIO_CONFIG: PortfolioConfig = {
   identity: {
-    displayName: 'AJITH',
+    displayName: 'AJITH S',
     fullName: 'Ajith Sethuraman',
     role: 'TECHNOLOGY DEVELOPER · PRODUCT BUILDER · ASPIRING CLOUD SECURITY ENGINEER',
     roleShort: 'TECHNOLOGY DEVELOPER',

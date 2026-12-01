@@ -22,7 +22,7 @@ export function useCinematicTimeline(
 
   const [isComplete, setIsComplete] = useState(reducedMotion);
   const [theme, setTheme] = useState<CornerTheme>(reducedMotion ? 'light' : 'dark');
-  const [sceneLabel, setSceneLabel] = useState(reducedMotion ? '11 · AJITH' : '01 · INTRO');
+  const [sceneLabel, setSceneLabel] = useState(reducedMotion ? '11 · AJITH S' : '01 · INTRO');
   const [timecode, setTimecode] = useState('00:00:00');
   const [progress, setProgress] = useState(reducedMotion ? 1 : 0);
 
